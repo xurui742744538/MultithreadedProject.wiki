@@ -1,1 +1,1 @@
-Welcome to the MultithreadedProjectOptimization wiki!
+Welcome to the MultithreadedProject wiki!
